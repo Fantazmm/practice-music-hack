@@ -49,9 +49,9 @@ class $modify(PMUOptions, GameOptionsLayer) {
         GameOptionsLayer::didToggle(tag);
     }
 
-    void onPracticeMusicSync() {
+    void onPracticeMusicSync(CCObject* sender) {
         ForceUnlock guard;
-        GameOptionsLayer::onPracticeMusicSync();
+        GameOptionsLayer::onPracticeMusicSync(sender);
     }
 };
 
@@ -65,11 +65,6 @@ class $modify(PMUPlay, PlayLayer) {
     void toggleMusicInPractice() {
         ForceUnlock guard;
         PlayLayer::toggleMusicInPractice();
-    }
-
-    void playPracticeMusic() {
-        ForceUnlock guard;
-        PlayLayer::playPracticeMusic();
     }
 
     void startMusic() {
