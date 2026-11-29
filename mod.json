@@ -3,30 +3,14 @@
   "gd": { "win": "2.2081" },
   "id": "ega.practice-music-unlock",
   "name": "Practice Music Unlock",
-  "version": "v0.1.0",
+  "version": "v0.2.0",
   "developer": "ega",
   "description": "Unlocks the Practice Music Sync option (Music Unlocker) without buying it",
   "settings": {
-    "unlock-type": {
-      "type": "int",
-      "name": "Unlock type",
-      "description": "Unlock type number of the Music Unlocker (found in the log). -1 = off",
-      "default": -1,
-      "min": -1,
-      "max": 100
-    },
-    "unlock-id": {
-      "type": "int",
-      "name": "Unlock id",
-      "description": "Item id of the Music Unlocker (found in the log). -1 = off",
-      "default": -1,
-      "min": -1,
-      "max": 100000
-    },
     "log-checks": {
       "type": "bool",
       "name": "Log unlock checks",
-      "description": "Write the unlock checks made inside a level to the Geode log (lines start with [PMU])",
+      "description": "Write unlock checks to the Geode log (lines start with [PMU]). Useful if something does not work",
       "default": true
     }
   }
